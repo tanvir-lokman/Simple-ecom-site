@@ -1,0 +1,275 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+    font-family: "Poppins", sans-serif;
+}
+
+/* Header section */
+
+#Header {
+    margin: 0 auto;
+    width: 72%;
+}
+
+#header-container {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 0;
+    margin-bottom: 60px;
+
+}
+
+#header-container .logo img {
+    width: 100%;
+    min-width: 148px;
+
+}
+
+#header-container .menu img {
+    width: 100%;
+    min-width: 48px;
+
+}
+
+/* Hero Section */
+
+#Hero {
+    margin: 0 auto;
+    width: 72%;
+    margin-bottom: 90px;
+}
+
+#hero-container {
+    display: flex;
+    background-color: #FEEAE9;
+    border-radius: 40px;
+    align-items: center;
+    padding: 40px;
+
+}
+
+.hero-image {
+    width: 100%;
+    max-width: 402px;
+}
+
+.hero-contents h1 {
+    color: #1F1F1F;
+    font-weight: bold;
+    font-size: 54px;
+    margin-bottom: 18px;
+}
+
+.hero-contents h2 {
+    color: #FF136F;
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.hero-contents p {
+    color: #4E4E4E;
+    font-size: 15px;
+    margin-bottom: 18px;
+}
+
+.hero-btn {
+    padding: 14px 30px;
+    border-radius: 6px;
+    border: none;
+    color: white;
+    background-image: linear-gradient(to bottom, #FF589B, #FF136F);
+}
+
+/* Category Section */
+
+#Category {
+    margin: 0 auto;
+    width: 72%;
+    margin-bottom: 100px;
+}
+
+.category-text {
+    font-size: 34px;
+    font-weight: 700;
+    color: #1F1F1F;
+    margin-bottom: 20px;
+}
+
+.Category-box {
+    display: flex;
+    justify-content: space-between;
+    gap: 11px;
+}
+
+.category {
+    justify-content: space-between;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    flex: 1;
+    padding: 25px 30px;
+    border-radius: 20px;
+
+
+}
+
+.Category-box h1 {
+    font-size: 36px;
+    color: white;
+    font-weight: 500;
+
+}
+
+
+/* Shoes Section */
+
+#shoes-section {
+    margin: 0 auto;
+    width: 72%;
+    margin-bottom: 100px;
+}
+
+.shoes-box {
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+
+}
+
+
+.shoes {
+    border: 3px solid #929292;
+    align-items: center;
+    padding: 20px;
+    border-radius: 20px;
+    max-width: 360px;
+    text-align: center;
+}
+
+
+.shoes img {
+    width: 100%;
+}
+
+.shoes * {
+    margin-bottom: 15px;
+}
+
+.all-text {
+    font-size: 24px;
+    color: #1F1F1F;
+    font-weight: 700;
+}
+
+.price {
+    color: #000000;
+    font-size: 24px;
+    font-weight: 500;
+}
+
+.text {
+    color: #4E4E4E;
+    font-size: 16px;
+}
+
+.btn-all {
+    padding: 10px 30px;
+    background-color: #000000;
+    color: #FFFFFF;
+    font-size: 16px;
+    border-radius: 7px;
+}
+
+
+
+/* Backpack-section */
+
+#Backpack-section {
+    margin: 0 auto;
+    width: 72%;
+    margin-bottom: 120px;
+}
+
+.Backpack-box {
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+.Backpack {
+    border: 3px solid #929292;
+    align-items: center;
+    padding: 20px;
+    border-radius: 20px;
+    max-width: 360px;
+    text-align: center;
+}
+
+.Backpack img {
+    width: 100%;
+
+}
+
+
+.Backpack * {
+    margin-bottom: 15px;
+}
+
+
+/* Newsletter Section */
+
+
+#Newsletter {
+    margin: 0 auto;
+    width: 72%;
+    margin-bottom: 100px;
+}
+
+#Newsletter-box {
+    text-align: center;
+    background-color: #FFF2F1;
+    padding: 150px;
+}
+
+
+#Newsletter-box {
+
+    color: #707070;
+    font-size: 16px;
+    font-weight: 500;
+
+}
+
+
+#Newsletter-box h1 {
+    color: #1F1F1F;
+    font-size: 30px;
+    font-weight: 500;
+}
+
+
+#Newsletter-box input {
+    width: 100%;
+    padding: 10px;
+    border: none;
+}
+
+
+#Newsletter-box form {
+    margin-top: 10px;
+    display: flex;
+
+}
+
+#Newsletter-box button {
+    padding: 14px 30px;
+    border-radius: 6px;
+    border: none;
+    color: white;
+    background-image: linear-gradient(to bottom, #FF589B, #FF136F);
+    border-bottom-left-radius: 0px;
+    border-top-left-radius: 0px;
+
+}

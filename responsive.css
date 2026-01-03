@@ -1,0 +1,27 @@
+@media screen and (max-width:1200px) {
+    .hero-contents h1 {
+        font-size: 22px;
+    }
+
+    .Category-box {
+        flex-wrap: wrap;
+    }
+}
+
+
+@media screen and (max-width:992px) {
+
+  
+
+
+}
+
+
+@media screen and (max-width:640px) {
+    #Header {
+        width: 98%;
+
+    }
+
+
+}
